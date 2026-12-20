@@ -9,7 +9,7 @@ body:
         Thanks for reporting. Please do **not** paste API keys, tokens, or private code.
   - type: input
     id: version
-    attributes: {label: VerityCore version, placeholder: "e.g. 0.2.0-beta.1"}
+    attributes: {label: VerityCore version, placeholder: "e.g. 0.2.0"}
     validations: {required: true}
   - type: input
     id: windows
