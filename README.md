@@ -20,7 +20,7 @@
 
 
 > [!IMPORTANT]
-> **VerityCore is in beta.** This repository is its public home for downloads, release notes, and feedback. The source code is proprietary and is not published here. Expect rough edges — and please tell us about them. That is exactly what this page is for.
+> **VerityCore is in early access with a small group of invited users.** This repository is its public home for release notes and feedback. The source code is proprietary and is not published here. Expect rough edges — and please tell us about them. That is exactly what this page is for.
 
 ## What VerityCore does
 
@@ -28,7 +28,7 @@ Public leaderboards cannot tell you whether an agent can be trusted with *your* 
 
 - **Evaluates agents on your repository** — repeatable tasks with acceptance criteria, run in an isolated workspace pinned to a known revision. Your source repository is never modified by an evaluation.
 - **Verifies independently** — the agent's own claim of success is never the verdict. Acceptance and regression checks run separately, and the patch is replayed on a clean revision before a verdict is recorded.
-- **Records evidence, not just outcomes** — what ran, what passed, what failed, how long it took, and what it cost where pricing is known.
+- **Records evidence, not just outcomes** — what ran, what passed, what failed, how long it took, and what it cost where provider prices are known.
 - **Compares agents fairly** — the same task, the same criteria, the same verification, across the agents and models you configure. VerityCore is vendor-neutral: it evaluates agents, it does not sell one.
 - **Keeps data local-first** — projects, tasks, runs, and evidence live on your machine. Agent credentials stay with each agent's own tooling.
 
@@ -59,7 +59,7 @@ Built for engineering teams adopting more than one coding agent, platform teams 
 3. **Install** and start your first evaluation. Updates are checked against this repository's releases, and the app verifies the update feed's signature before downloading — if verification fails, the update is refused.
 
 > [!WARNING]
-> During beta the installer may not yet carry a commercial code-signing certificate, so Windows SmartScreen may warn on first run. Only proceed if you downloaded from this repository and the checksum matches. Release notes will say so plainly until signing is in place.
+> The installer may not yet carry a commercial code-signing certificate, so Windows SmartScreen may warn on first run. Only proceed if you downloaded from this repository and the checksum matches. Release notes will say so plainly until signing is in place.
 
 ## Trust and boundaries, stated plainly
 
@@ -74,9 +74,9 @@ Built for engineering teams adopting more than one coding agent, platform teams 
 
 ## Limitations
 
-- **Beta software.** Features, formats, and verdict semantics may change between releases. Release notes call out breaking changes.
+- **Early-access software.** Features, formats, and verdict semantics may change between releases. Release notes call out breaking changes.
 - **Windows only** for now.
-- **Network egress is not fully isolated** in the current beta: agents may be able to reach the network depending on the agent and its configuration. Do not run evaluations on code or data that must never leave your machine until a release states otherwise.
+- **Network egress is not fully isolated** in the current release: agents may be able to reach the network depending on the agent and its configuration. Do not run evaluations on code or data that must never leave your machine until a release states otherwise.
 - **No qualification claim without evidence.** Readiness indicators in the app are not qualifications. An agent is only as proven as the recorded verdicts behind it.
 - **Costs are estimates** where shown, computed from the price table you configure; your provider's invoice is the source of truth.
 
@@ -104,7 +104,7 @@ No. VerityCore is proprietary software by JANORIN. This repository contains down
 <details>
 <summary><strong>Does my code leave my machine?</strong></summary>
 
-Evaluations run locally. However, the agents you configure typically call their providers' models over the network, and the current beta does not fully isolate network egress (see [Limitations](#limitations)). What an agent sends to its provider is governed by that provider.
+Evaluations run locally. However, the agents you configure typically call their providers' models over the network, and the current release does not fully isolate network egress (see [Limitations](#limitations)). What an agent sends to its provider is governed by that provider.
 </details>
 
 <details>
@@ -120,9 +120,9 @@ Because a confident number built on insufficient evidence is worse than an hones
 </details>
 
 <details>
-<summary><strong>How much does it cost?</strong></summary>
+<summary><strong>How do I get access?</strong></summary>
 
-Beta terms are stated in each release. Pricing for general availability has not been announced.
+VerityCore is currently available to a small group of invited users while it is proven on real repositories. Watch this repository for release notes and wider availability.
 </details>
 
 ## License
