@@ -1,0 +1,32 @@
+name: Bug report
+description: Something in VerityCore did not work as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please do **not** paste API keys, tokens, or private code.
+  - type: input
+    id: version
+    attributes: {label: VerityCore version, placeholder: "e.g. 0.2.0-beta.1"}
+    validations: {required: true}
+  - type: input
+    id: windows
+    attributes: {label: Windows version, placeholder: "e.g. Windows 11 23H2"}
+    validations: {required: true}
+  - type: textarea
+    id: happened
+    attributes: {label: What happened?}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: What did you expect?}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps to reproduce}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Screenshots or run-report details (redact secrets and private code)}

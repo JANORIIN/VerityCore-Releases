@@ -1,0 +1,16 @@
+name: Feature request
+description: Something VerityCore should do that it does not yet
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: What problem are you trying to solve?}
+    validations: {required: true}
+  - type: textarea
+    id: proposal
+    attributes: {label: What would you like VerityCore to do?}
+    validations: {required: true}
+  - type: textarea
+    id: today
+    attributes: {label: How do you handle this today?}

@@ -1,0 +1,30 @@
+name: Feedback
+description: You tried VerityCore — tell us what worked and what did not
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Honest feedback shapes the product. Please do **not** paste API keys, tokens, or private code.
+  - type: input
+    id: version
+    attributes: {label: VerityCore version}
+  - type: textarea
+    id: context
+    attributes: {label: What were you evaluating? (agents, kind of repository, team size — no private details needed)}
+    validations: {required: true}
+  - type: textarea
+    id: worked
+    attributes: {label: What worked well?}
+  - type: textarea
+    id: confused
+    attributes: {label: What confused you or slowed you down?}
+  - type: textarea
+    id: trust
+    attributes: {label: What would make you trust a verdict more?}
+  - type: dropdown
+    id: again
+    attributes:
+      label: Would you run VerityCore again next week?
+      options: ["Yes", "Maybe", "No"]
