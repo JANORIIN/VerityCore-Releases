@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Security concern
-    url: https://github.com/JANORIIN/VerityCore-Releases/blob/main/SECURITY.md
-    about: Please report security issues privately, not as public issues.
+  - name: Apply for the beta
+    url: https://getveritycore.com/
+    about: The only beta application path. Applying does not guarantee acceptance or a date.
+  - name: Ask a question
+    url: https://github.com/JANORIIN/VerityCore-Releases/discussions
+    about: Questions and general discussion belong in Discussions, not Issues.
+  - name: Report a security issue
+    url: https://github.com/JANORIIN/VerityCore-Releases/security/policy
+    about: Please report security issues privately. Never open a public issue for them.

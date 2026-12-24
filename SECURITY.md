@@ -1,32 +1,33 @@
 # Security policy
 
-VerityCore evaluates AI agents that run code. We take reports about its isolation,
-verification, update mechanism, and data handling seriously.
-
 ## Reporting a vulnerability
 
-Please do **not** open a public issue for a security concern.
+Please report security issues **privately** through GitHub's private
+vulnerability reporting on this repository (Security tab → Report a
+vulnerability). Do not open a public issue, and do not include secrets
+or private code in your report.
 
-Use GitHub's private vulnerability reporting for this repository
-(Security tab → Report a vulnerability) when available. If it is not
-available, open an issue titled "Security contact request" with no technical
-details, and JANORIN will provide a private channel.
+Tell us: the version affected, what an attacker could do, and steps to
+reproduce with your own test data.
 
-Include: affected version, a description of the issue, steps to reproduce with
-non-sensitive test data, and the impact you believe it has. Never include real
-credentials or private customer code.
+## Supported versions
 
-## Scope
+VerityCore is in closed beta — applications open at
+getveritycore.com, with no public release yet. Once distribution begins, only the
+latest release will be supported; always update before reporting.
 
-- The VerityCore desktop application and its installer/updater.
-- This repository's release artifacts and update feed.
+## Known limitation: network egress
 
-Out of scope: vulnerabilities in third-party agents or model providers you
-configure inside VerityCore (report those to their vendors), and issues that
-require already-compromised local administrator access.
+Network egress is not fully isolated in the current build. Agents you
+configure typically call their providers over the network, and may be
+able to reach the network depending on the agent and its configuration.
+**Do not run evaluations on code or data that must never leave your
+machine** until a release states otherwise.
 
-## Our commitments
+## What VerityCore will never ask you to do
 
-- We acknowledge reports and keep you updated on remediation.
-- Fixes ship through the signed update feed and are described in release notes.
-- Known limitations are documented in the README rather than hidden.
+- Disable Windows security, antivirus, or SmartScreen.
+- Paste tokens, passwords, or API keys into an issue.
+- Download VerityCore from anywhere except the channel named in your
+  beta invitation or this repository's Releases. No public release
+  exists yet, so any public download offered today is not from us.

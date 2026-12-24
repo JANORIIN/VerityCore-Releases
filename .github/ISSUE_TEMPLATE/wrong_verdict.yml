@@ -1,0 +1,63 @@
+name: Wrong verdict
+description: A run passed that should have failed, or failed that should have passed.
+title: "[Verdict]: "
+labels: ["verdict", "beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Verdict correctness is the core of VerityCore. These reports get priority.
+  - type: input
+    id: version
+    attributes:
+      label: VerityCore version
+      description: Shown in Settings, and in the release name you downloaded.
+      placeholder: e.g. 0.1.1
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: e.g. Windows 11 23H2
+    validations:
+      required: true
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Which way is it wrong?
+      options:
+        - Passed, but should have failed
+        - Failed, but should have passed
+        - Not evaluated, but evidence existed
+        - Evaluated, but evidence was missing
+    validations:
+      required: true
+  - type: textarea
+    id: task
+    attributes:
+      label: The task and repository shape
+      description: Describe the task and repo type. Do not paste private code.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Which checks ran, and what did they report?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why do you believe the verdict is wrong?
+    validations:
+      required: true
+  - type: checkboxes
+    id: redaction
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed secrets, tokens, passwords, and private code from everything above.
+          required: true
+        - label: I searched existing issues and did not find this problem.
+          required: true

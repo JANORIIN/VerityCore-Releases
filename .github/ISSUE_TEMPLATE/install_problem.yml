@@ -1,0 +1,48 @@
+name: Install or update problem
+description: Download, checksum, install, update, or uninstall trouble.
+title: "[Install]: "
+labels: ["install", "beta"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: VerityCore version
+      description: Shown in Settings, and in the release name you downloaded.
+      placeholder: e.g. 0.1.1
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: e.g. Windows 11 23H2
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Where did it stop?
+      options: [Download, Checksum verification, Installer start, SmartScreen, First launch, Update, Uninstall]
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Exact message shown (redact personal paths if you wish)
+    validations:
+      required: true
+  - type: checkboxes
+    id: checksum
+    attributes:
+      label: Checksum
+      options:
+        - label: I verified the SHA-256 checksum matched the release page.
+  - type: checkboxes
+    id: redaction
+    attributes:
+      label: Before submitting
+      options:
+        - label: I removed secrets, tokens, passwords, and private code from everything above.
+          required: true
+        - label: I searched existing issues and did not find this problem.
+          required: true
