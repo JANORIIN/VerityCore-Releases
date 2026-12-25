@@ -179,8 +179,7 @@ Cursor Agent CLI, Google Antigravity CLI, Cline CLI, Aider, Gemini CLI,
 Pi Coding Agent, Grok Build CLI, Qwen Code CLI, Factory Droid CLI,
 Devin CLI, Kilo Code CLI, Amp CLI, Kiro CLI, ZCode CLI, and OpenCode CLI. **In preparation — not yet qualified:**
 an adapter is only presented as qualified after it passes the full
-qualification protocol inside isolation. Replit is not currently
-supported (cloud-only, no local CLI) and is not counted above.
+qualification protocol inside isolation.
 
 </details>
 
