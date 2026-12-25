@@ -1,6 +1,6 @@
 <div align="center">
 
-![VerityCore — Know what your agents actually proved](assets/hero-banner.png)
+![VerityCore — Know what your agents actually proved](assets/hero-banner.svg)
 
 ### Know what your agents actually proved.
 
@@ -57,15 +57,15 @@ control, a pristine patch replay, and evidence you can audit.
 
 | Evaluate | Agents |
 |---|---|
-| ![New evaluation](assets/evaluate.png) | ![Agents](assets/agents.png) |
+| ![New evaluation](assets/evaluate.svg) | ![Agents](assets/agents.svg) |
 
 | History & verdicts | Overview |
 |---|---|
-| ![History](assets/history.png) | ![Overview](assets/overview.png) |
+| ![History](assets/history.svg) | ![Overview](assets/overview.svg) |
 
 | Settings & isolation boundaries | |
 |---|---|
-| ![Settings — current defaults, including the honest note that a Git worktree is not a security sandbox](assets/settings.png) | |
+| ![Settings — current defaults, including the honest note that a Git worktree is not a security sandbox](assets/settings.svg) | |
 
 <sub>Screenshots show sample data for illustration — projects, runs, and
 figures are not real qualified results. An agent shown as detected or
