@@ -1,137 +1,236 @@
-<p align="center">
-  <img src="assets/banner.png" alt="VerityCore — Evidence before trust. Evaluate AI coding agents on your own repository and get a verdict backed by evidence you can inspect. By JANORIN." width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <strong>A trusted platform for evaluating AI coding agents' work.</strong><br>
-  Run repeatable tasks from your own repository, verify the result independently,<br>
-  and get a verdict backed by evidence — not a score you take on faith.
-</p>
+![VerityCore — Know what your agents actually proved](assets/hero-banner.svg)
 
-<p align="center">
-  <a href="https://github.com/JANORIIN/VerityCore-Releases/releases/latest"><strong>Download for Windows</strong></a>
-  ·
-  <a href="#how-verification-works">How verification works</a>
-  ·
-  <a href="#feedback">Give feedback</a>
-  ·
-  <a href="#limitations">Limitations</a>
-</p>
+### Know what your agents actually proved.
 
+**Independent evaluation for AI coding agents, by JANORIN.**
+Your agent says "done." VerityCore checks whether it actually proved it.
 
-> [!IMPORTANT]
-> **VerityCore is in early access with a small group of invited users.** This repository is its public home for release notes and feedback. The source code is proprietary and is not published here. Expect rough edges — and please tell us about them. That is exactly what this page is for.
+**Official website: [getveritycore.com](https://getveritycore.com/)** ·
+**[Apply for the beta](https://getveritycore.com/)**
 
-## What VerityCore does
+[![Apply for the beta](https://img.shields.io/badge/Closed%20beta-apply%20at%20getveritycore.com-d29922?style=for-the-badge&logo=github)](https://getveritycore.com/)
+[![Report a bug](https://img.shields.io/badge/Report%20a%20bug-Issues-d73a49?style=for-the-badge&logo=github)](../../issues/new/choose)
+[![Discussions](https://img.shields.io/badge/Ask-Discussions-1f6feb?style=for-the-badge&logo=github)](../../discussions)
 
-Public leaderboards cannot tell you whether an agent can be trusted with *your* code. VerityCore answers that locally, with evidence:
+<sub>Windows 10/11 (planned first platform) · Local-first by design · Closed beta — applications open, no public release yet</sub>
 
-- **Evaluates agents on your repository** — repeatable tasks with acceptance criteria, run in an isolated workspace pinned to a known revision. Your source repository is never modified by an evaluation.
-- **Verifies independently** — the agent's own claim of success is never the verdict. Acceptance and regression checks run separately, and the patch is replayed on a clean revision before a verdict is recorded.
-- **Records evidence, not just outcomes** — what ran, what passed, what failed, how long it took, and what it cost where provider prices are known.
-- **Compares agents fairly** — the same task, the same criteria, the same verification, across the agents and models you configure. VerityCore is vendor-neutral: it evaluates agents, it does not sell one.
-- **Keeps data local-first** — projects, tasks, runs, and evidence live on your machine. Agent credentials stay with each agent's own tooling.
+</div>
 
-<p align="center">
-  <img src="assets/overview.png" alt="VerityCore overview: assurance status with measured facts and recent verdicts" width="100%">
-  <br><em>Assurance status first — verdicts, evidence, and qualification status, with denominators. Product UI with sample data.</em>
-</p>
+---
 
-Built for engineering teams adopting more than one coding agent, platform teams deciding where agent autonomy is safe to widen, and anyone who has to justify an agent decision to a reviewer with evidence instead of anecdotes.
+## The problem
 
-## How verification works
+AI coding agents finish a task and tell you everything passed. That is a
+**claim**, not evidence. The agent graded its own homework — in its own
+environment, against checks it could see, and sometimes change.
 
-1. **Baseline gate** — before an agent runs, the task's checks must behave as expected on the untouched revision. A task that cannot fail cannot prove anything.
-2. **Isolated run** — the agent works in an isolated workspace at a pinned revision, under the boundaries shown in Settings → Security &amp; isolation.
-3. **Independent checks** — acceptance criteria and regression checks are evaluated separately, so "did the new thing" and "broke the old thing" are never blurred into one number.
-4. **Pristine replay** — the patch is replayed onto a clean revision and re-verified. A result that only works inside the agent's own workspace does not pass.
-5. **Verdict with evidence** — accepted, not accepted, or no verdict, each with the run report behind it. "No verdict" is a first-class outcome: when evidence is insufficient, VerityCore says so instead of guessing.
+## The VerityCore answer
 
-<p align="center">
-  <img src="assets/new-evaluation.png" alt="Starting a new evaluation: project, task, and agent configuration" width="100%">
-  <br><em>Starting an evaluation: project, task with acceptance criteria, agent configuration. Product UI with sample data.</em>
-</p>
+VerityCore is designed to run the agent under controlled conditions, then
+verify the result **independently of the agent**: against a recorded
+baseline, with acceptance and regression checks outside the agent's
+control, a pristine patch replay, and evidence you can audit.
 
-## Download and install
+| | Agent's own report | VerityCore verdict |
+|---|---|---|
+| Who checks? | The agent itself | Independent checks, outside agent control |
+| Baseline | Whatever the agent remembers | Recorded before anything runs |
+| Missing evidence | Quietly ignored | **Not evaluated** — never a silent pass |
+| Result | "Trust me, done." | Pass / Fail / Not evaluated, with evidence |
 
-1. **Download** the latest installer for Windows (64-bit) from [Releases](https://github.com/JANORIIN/VerityCore-Releases/releases/latest). macOS and Linux builds are not available yet.
-2. **Verify** the download against the SHA-256 checksum published with each release.
-3. **Install** and start your first evaluation. Updates are checked against this repository's releases, and the app verifies the update feed's signature before downloading — if verification fails, the update is refused.
+## How it works
 
-> [!WARNING]
-> The installer may not yet carry a commercial code-signing certificate, so Windows SmartScreen may warn on first run. Only proceed if you downloaded from this repository and the checksum matches. Release notes will say so plainly until signing is in place.
-
-## Trust and boundaries, stated plainly
-
-<p align="center">
-  <img src="assets/settings-trust.png" alt="Settings: Security and isolation boundaries are always visible" width="100%">
-  <br><em>Security &amp; isolation settings are always visible, never collapsed or hidden. Product UI with sample data.</em>
-</p>
-
-- Isolation boundaries and their limits are shown in the app, in Settings → Security &amp; isolation. Read them before running agents on sensitive code.
-- Worktree isolation is **not** an operating-system sandbox, and the app says so where you choose it.
-- Verdicts describe the tasks and checks that actually ran. VerityCore does not certify an agent as generally "safe" or "qualified" beyond the evidence recorded.
-
-## Limitations
-
-- **Early-access software.** Features, formats, and verdict semantics may change between releases. Release notes call out breaking changes.
-- **Windows only** for now.
-- **Network egress is not fully isolated** in the current release: agents may be able to reach the network depending on the agent and its configuration. Do not run evaluations on code or data that must never leave your machine until a release states otherwise.
-- **No qualification claim without evidence.** Readiness indicators in the app are not qualifications. An agent is only as proven as the recorded verdicts behind it.
-- **Costs are estimates** where shown, computed from the price table you configure; your provider's invoice is the source of truth.
-
-## Feedback
-
-Until a dedicated website exists, GitHub is VerityCore's home — downloads, release notes, and your voice.
-
-| | |
+| Step | What happens |
 |---|---|
-| 🐛 **Found a bug?** | [Open a bug report](https://github.com/JANORIIN/VerityCore-Releases/issues/new?template=bug-report.yml) |
-| 💬 **Tried it?** | [Share feedback](https://github.com/JANORIIN/VerityCore-Releases/issues/new?template=feedback.yml) — what worked, what confused you, what would make you trust a verdict more |
-| ✨ **Missing something?** | [Request a feature](https://github.com/JANORIIN/VerityCore-Releases/issues/new?template=feature-request.yml) |
-| 🔒 **Security concern?** | Do not open a public issue — see [SECURITY.md](SECURITY.md) |
+| **1. Baseline** | Your repository state is recorded before anything runs. |
+| **2. Isolated run** | The agent works inside an isolated environment with explicit permissions. |
+| **3. Independent checks** | Acceptance and regression tests run outside the agent's control, and the patch is replayed on a pristine checkout. |
+| **4. Evidence** | Every run produces auditable evidence bound to its identity. |
+| **5. Verdict** | Pass, fail, or *not evaluated* — a result that fails the checks or does not reproduce in replay does not pass, and missing evidence stays missing. |
 
-Include your VerityCore version, Windows version, and steps to reproduce. **Never paste API keys, tokens, or private code into an issue.**
+> **Execution ≠ acceptance ≠ security assurance.** VerityCore separates
+> what ran, what passed, and what was proven.
+
+## See it
+
+| Evaluate | Agents |
+|---|---|
+| ![New evaluation](assets/evaluate.svg) | ![Agents](assets/agents.svg) |
+
+| History & verdicts | Overview |
+|---|---|
+| ![History](assets/history.svg) | ![Overview](assets/overview.svg) |
+
+| Settings & isolation boundaries | |
+|---|---|
+| ![Settings — current defaults, including the honest note that a Git worktree is not a security sandbox](assets/settings.svg) | |
+
+<sub>Screenshots show sample data for illustration — projects, runs, and
+figures are not real qualified results. An agent shown as detected or
+"Ready" is not the same as qualified: qualification requires passing the
+full protocol inside isolation.</sub>
+
+## Availability
+
+> **Closed beta — applications open, no public release yet.** There is no public download yet, and this repository's Releases page has no installer.
+>
+> **[Apply for the beta at getveritycore.com](https://getveritycore.com/)** — the only application path. Applying does not guarantee acceptance or a date.
+>
+> Accepted testers will be told exactly where to get their build and how
+> to verify its SHA-256 checksum. Anyone offering a VerityCore download
+> anywhere else today is not us.
+
+**Planned system requirements**
+
+- Windows 10 or 11 (64-bit)
+- A Git repository to evaluate
+- An AI coding agent you already use
+
+## What VerityCore is — and is not
+
+- It **is** an independent evaluation layer: it checks an agent's work
+  under controlled conditions and issues a verdict tied to evidence.
+- It is **not** a coding agent, not an in-editor code-review tool, and
+  not a replacement for your project's own tests.
+
+## Independent verification, in preparation
+
+Beyond project tests, VerityCore is building verification criteria
+derived from the task description itself, sealed before the agent runs
+and hidden from it, so a weakened project test can be flagged rather
+than quietly trusted. This layer starts advisory and only becomes a
+binding gate after its accuracy is measured on known-outcome tasks.
+**Advisory means** the signal is shown alongside the verdict as an extra
+warning; by itself it neither accepts nor rejects a run.
+
+That does not soften the binding checks. The verdict rests on the
+recorded evidence of the checks that actually ran — baseline,
+independent acceptance/regression checks, and pristine patch replay. A
+result that fails those checks, or whose replay does not reproduce, does
+not pass; when that evidence is missing, the result is *not evaluated*,
+never a silent pass. The advisory signal adds a warning on top of that
+verdict — it does not replace it in either direction.
+
+## Principles
+
+- **Local-first by design.** Local evaluation is designed to work
+  without an account and without sending your code to us.
+- **Fail closed.** If evidence is missing or a check cannot run, the
+  result is *not evaluated* — never a silent pass.
+- **Identity ≠ repository access.** GitHub sign-in proves identity only;
+  repository permissions are always a separate, explicit grant.
+- **No mock success.** Unavailable providers and unfinished integrations
+  are shown honestly, never faked.
+
+## Feedback — we read everything
+
+| I want to… | Go to |
+|---|---|
+| Report a bug | [New bug report](../../issues/new?template=bug_report.yml) |
+| Challenge a verdict I think is wrong | [Wrong verdict report](../../issues/new?template=wrong_verdict.yml) |
+| Report an install or update problem | [Install problem](../../issues/new?template=install_problem.yml) |
+| Request a feature | [Feature request](../../issues/new?template=feature_request.yml) |
+| Ask a question or discuss | [Discussions](../../discussions) |
+| Report a security issue privately | [Security policy](SECURITY.md) — please do **not** open a public issue |
+
+**Never paste secrets, tokens, passwords, or private code into an
+issue.** Redact first; describe the shape of the problem instead.
 
 ## FAQ
 
 <details>
-<summary><strong>Is VerityCore open source?</strong></summary>
+<summary><b>Can I download VerityCore today?</b></summary>
 
-No. VerityCore is proprietary software by JANORIN. This repository contains downloads, documentation, and feedback channels only.
+No public download exists yet. **[Apply for the beta at getveritycore.com](https://getveritycore.com/)** — the only application path. Applying does not guarantee acceptance or a date.
+
 </details>
 
 <details>
-<summary><strong>Does my code leave my machine?</strong></summary>
+<summary><b>Does VerityCore send my code to the cloud?</b></summary>
 
-Evaluations run locally. However, the agents you configure typically call their providers' models over the network, and the current release does not fully isolate network egress (see [Limitations](#limitations)). What an agent sends to its provider is governed by that provider.
+Local evaluation is designed to be local-first: without an account and
+without sending your code to us. **Network egress is not fully isolated
+in the current build, however:** agents you configure typically call
+their providers over the network, and may be able to reach the network
+depending on the agent and its configuration. **Do not run evaluations
+on code or data that must never leave your machine** until a release
+states otherwise.
+
 </details>
 
 <details>
-<summary><strong>Which agents can it evaluate?</strong></summary>
+<summary><b>What does "Not evaluated" mean?</b></summary>
 
-Agents are configured through adapters in the app; the supported set grows over time and is listed in the app and release notes.
+It means the evidence needed for a verdict was missing or a check could
+not run. VerityCore never converts missing evidence into a pass.
+
 </details>
 
 <details>
-<summary><strong>Why "no verdict" instead of a score?</strong></summary>
+<summary><b>Which agent adapters are in preparation?</b></summary>
 
-Because a confident number built on insufficient evidence is worse than an honest "we don't know yet." Verdicts in VerityCore are backed by checks that actually ran.
+No adapter is qualified yet. Claude Code is the first qualification
+target; beta testers should expect to start there, not with the full
+list. VerityCore is designed to be vendor-neutral, with 16 adapters in
+preparation: Claude Code, Codex, GitHub Copilot, Cursor Agent,
+Antigravity, Cline, Aider, Gemini CLI, Pi, Grok, Qwen, Factory Droid,
+Devin, Kilo Code, Amp, and Kiro. **In preparation — not yet qualified:**
+an adapter is only presented as qualified after it passes the full
+qualification protocol inside isolation. Replit is not currently
+supported (cloud-only, no local CLI) and is not counted above.
+
 </details>
 
 <details>
-<summary><strong>How do I get access?</strong></summary>
+<summary><b>Is this open source?</b></summary>
 
-VerityCore is currently available to a small group of invited users while it is proven on real repositories. Watch this repository for release notes and wider availability.
+No. This repository contains documentation and feedback channels only —
+the application source is not published here.
+
 </details>
 
-## License
+## Documentation
 
-VerityCore is proprietary software. All rights reserved. Downloading or using VerityCore does not grant any right to copy, modify, redistribute, or reverse-engineer it, except as expressly permitted by JANORIN in writing or by applicable law. Full terms accompany the installer.
+- [Install, update & uninstall](docs/INSTALL.md)
+- [Getting started](docs/GETTING-STARTED.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [FAQ](docs/FAQ.md)
+- [Support](SUPPORT.md)
+- [Changelog](CHANGELOG.md)
+
+## Limitations, plainly
+
+- **Windows first.** Windows 10/11 (64-bit) is the planned first
+  platform; macOS and Linux are not available yet.
+- **Adapters are not yet qualified.** Detection is not qualification.
+  Claude Code is the first qualification target.
+- **Network egress is not fully isolated** in the current build: agents
+  may be able to reach the network depending on the agent and its
+  configuration. **Do not run evaluations on code or data that must
+  never leave your machine** until a release states otherwise.
+- **Independent verification starts advisory** — shown as an extra
+  signal, not a binding accept/reject gate — until its accuracy is
+  measured on known-outcome tasks.
+- **No public release yet**, so there is nothing to install today.
+
+## Official channels
+
+- Website and beta application: [getveritycore.com](https://getveritycore.com/)
+- This repository — documentation, feedback, and (when they exist)
+  releases: `JANORIIN/VerityCore-Releases`, the official GitHub account
+  for VerityCore by JANORIN. The website links here, and this page links
+  back; treat any other download source as not us.
+
+## Status
+
+**Closed beta — applications open, no public release yet.** **[Apply for the beta at getveritycore.com](https://getveritycore.com/)** — the only application path. Applying does not guarantee acceptance or a date. Public availability
+follows the beta gates: qualified real-agent runs, an audited installer
+payload, and a stated signing status with SHA-256 verification.
 
 ---
 
-<p align="center">
-  <strong>VerityCore</strong> — evidence before trust.<br>
-  by <strong>JANORIN</strong>
-</p>
+<div align="center">
+<sub>VerityCore by JANORIN · Know what your agents actually proved. · <a href="https://getveritycore.com/">getveritycore.com</a></sub>
+</div>
