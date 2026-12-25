@@ -173,10 +173,11 @@ not run. VerityCore never converts missing evidence into a pass.
 
 No adapter is qualified yet. Claude Code is the first qualification
 target; beta testers should expect to start there, not with the full
-list. VerityCore is designed to be vendor-neutral, with 16 adapters in
-preparation: Claude Code, Codex, GitHub Copilot, Cursor Agent,
-Antigravity, Cline, Aider, Gemini CLI, Pi, Grok, Qwen, Factory Droid,
-Devin, Kilo Code, Amp, and Kiro. **In preparation — not yet qualified:**
+list. VerityCore is designed to be vendor-neutral, with 18 named local
+adapters in preparation: Claude Code, Codex CLI, GitHub Copilot CLI,
+Cursor Agent CLI, Google Antigravity CLI, Cline CLI, Aider, Gemini CLI,
+Pi Coding Agent, Grok Build CLI, Qwen Code CLI, Factory Droid CLI,
+Devin CLI, Kilo Code CLI, Amp CLI, Kiro CLI, ZCode CLI, and OpenCode CLI. **In preparation — not yet qualified:**
 an adapter is only presented as qualified after it passes the full
 qualification protocol inside isolation. Replit is not currently
 supported (cloud-only, no local CLI) and is not counted above.
