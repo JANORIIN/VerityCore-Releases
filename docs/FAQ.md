@@ -21,7 +21,9 @@ Evidence was missing or a check could not run, so VerityCore refuses to
 guess. It is not a pass and not a fail.
 
 **Where do I download VerityCore?**
-Nowhere yet — there is no public release. **[Apply for the beta at getveritycore.com](https://getveritycore.com/)** — the only application path. Applying does not guarantee acceptance or a date.
+Nowhere yet — there is no public release, and beta applications are
+not open yet. When they open, they will be announced in this
+repository, currently VerityCore's only official public channel.
 Accepted testers will be told where to get their build; verify the
 SHA-256 checksum before installing.
 

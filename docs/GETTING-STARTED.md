@@ -1,10 +1,12 @@
 # Getting started
 
-> **Status: closed beta — applications open at [getveritycore.com](https://getveritycore.com/), no public release yet.** There
+> **Status: closed beta in preparation — no public release yet, and beta
+> applications are not open yet. When they open, they will be announced
+> in this repository, currently VerityCore's only official public
+> channel.** There
 > is no download yet; this guide describes the first-run flow for when
 > accepted beta testing begins.
-> Apply at [getveritycore.com](https://getveritycore.com/) — applying
-> does not guarantee acceptance or a date.
+> Watch this repository for the announcement when applications open.
 
 1. **Open VerityCore.** Local evaluation needs no account.
 2. **Register a project** — point VerityCore at a Git repository.

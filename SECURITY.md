@@ -12,8 +12,9 @@ reproduce with your own test data.
 
 ## Supported versions
 
-VerityCore is in closed beta — applications open at
-getveritycore.com, with no public release yet. Once distribution begins, only the
+VerityCore is in closed beta preparation, with no public release yet
+and beta applications not open yet. This repository is currently its
+only official public channel. Once distribution begins, only the
 latest release will be supported; always update before reporting.
 
 ## Known limitation: network egress

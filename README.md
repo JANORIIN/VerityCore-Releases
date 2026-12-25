@@ -7,14 +7,14 @@
 **Independent evaluation for AI coding agents, by JANORIN.**
 Your agent says "done." VerityCore checks whether it actually proved it.
 
-**Official website: [getveritycore.com](https://getveritycore.com/)** ·
-**[Apply for the beta](https://getveritycore.com/)**
+**This repository is currently VerityCore's only official public channel.**
+[Closed beta status](#availability) · [Discussions](../../discussions)
 
-[![Apply for the beta](https://img.shields.io/badge/Closed%20beta-apply%20at%20getveritycore.com-d29922?style=for-the-badge&logo=github)](https://getveritycore.com/)
+[![Closed beta in preparation](https://img.shields.io/badge/Closed%20beta-in%20preparation-d29922?style=for-the-badge&logo=github)](#availability)
 [![Report a bug](https://img.shields.io/badge/Report%20a%20bug-Issues-d73a49?style=for-the-badge&logo=github)](../../issues/new/choose)
 [![Discussions](https://img.shields.io/badge/Ask-Discussions-1f6feb?style=for-the-badge&logo=github)](../../discussions)
 
-<sub>Windows 10/11 (planned first platform) · Local-first by design · Closed beta — applications open, no public release yet</sub>
+<sub>Windows 10/11 (planned first platform) · Local-first by design · Closed beta in preparation — no public release yet</sub>
 
 </div>
 
@@ -74,9 +74,16 @@ full protocol inside isolation.</sub>
 
 ## Availability
 
-> **Closed beta — applications open, no public release yet.** There is no public download yet, and this repository's Releases page has no installer.
+> **Closed beta in preparation — no public release yet.** There is no
+> public download yet, and this repository's Releases page has no
+> installer.
 >
-> **[Apply for the beta at getveritycore.com](https://getveritycore.com/)** — the only application path. Applying does not guarantee acceptance or a date.
+> **Beta applications are not open yet.** When they open, they will be
+> announced in this repository — currently VerityCore's only official
+> public channel. Watch this repository for that announcement, or join
+> [Discussions](../../discussions) to follow along and ask questions.
+> Please do not post an email address, secrets, or private code in a
+> public issue or discussion. See [Closed beta status](docs/BETA.md).
 >
 > Accepted testers will be told exactly where to get their build and how
 > to verify its SHA-256 checksum. Anyone offering a VerityCore download
@@ -143,7 +150,9 @@ issue.** Redact first; describe the shape of the problem instead.
 <details>
 <summary><b>Can I download VerityCore today?</b></summary>
 
-No public download exists yet. **[Apply for the beta at getveritycore.com](https://getveritycore.com/)** — the only application path. Applying does not guarantee acceptance or a date.
+No public download exists yet, and beta applications are not open yet.
+When they open, they will be announced in this repository. Watch this
+repository, or join [Discussions](../../discussions) to follow along.
 
 </details>
 
@@ -193,6 +202,7 @@ the application source is not published here.
 
 ## Documentation
 
+- [Closed beta status](docs/BETA.md)
 - [Install, update & uninstall](docs/INSTALL.md)
 - [Getting started](docs/GETTING-STARTED.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md)
@@ -215,22 +225,25 @@ the application source is not published here.
   measured on known-outcome tasks.
 - **No public release yet**, so there is nothing to install today.
 
-## Official channels
+## Official channel
 
-- Website and beta application: [getveritycore.com](https://getveritycore.com/)
-- This repository — documentation, feedback, and (when they exist)
-  releases: `JANORIIN/VerityCore-Releases`, the official GitHub account
-  for VerityCore by JANORIN. The website links here, and this page links
-  back; treat any other download source as not us.
+This repository, `JANORIIN/VerityCore-Releases`, is currently
+VerityCore's **only official public channel**: status, documentation,
+feedback, and — when they exist — releases all live here. There is no
+official website, download mirror, or application form operating today.
+Treat any other download source, and any page claiming otherwise, as
+not us.
 
 ## Status
 
-**Closed beta — applications open, no public release yet.** **[Apply for the beta at getveritycore.com](https://getveritycore.com/)** — the only application path. Applying does not guarantee acceptance or a date. Public availability
+**Closed beta in preparation — no public release yet, and beta
+applications are not open yet.** When applications open, they will be
+announced in this repository. Public availability
 follows the beta gates: qualified real-agent runs, an audited installer
 payload, and a stated signing status with SHA-256 verification.
 
 ---
 
 <div align="center">
-<sub>VerityCore by JANORIN · Know what your agents actually proved. · <a href="https://getveritycore.com/">getveritycore.com</a></sub>
+<sub>VerityCore by JANORIN · Know what your agents actually proved.</sub>
 </div>

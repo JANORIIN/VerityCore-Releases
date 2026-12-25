@@ -1,6 +1,9 @@
 # Install, update & uninstall
 
-> **Status: closed beta — applications open at [getveritycore.com](https://getveritycore.com/), no public release yet.** There
+> **Status: closed beta in preparation — no public release yet, and beta
+> applications are not open yet. When they open, they will be announced
+> in this repository, currently VerityCore's only official public
+> channel.** There
 > is no release and no installer to download yet. The steps below
 > describe how installation will work for accepted beta testers;
 > until then, any VerityCore download offered anywhere is not from us.

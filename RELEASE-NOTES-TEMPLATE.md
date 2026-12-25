@@ -43,6 +43,6 @@
 ## Feedback
 Bugs, wrong verdicts, and feature requests:
 https://github.com/JANORIIN/VerityCore-Releases/issues
-Beta application (only path): https://getveritycore.com/
+Beta status and announcements: https://github.com/JANORIIN/VerityCore-Releases
 
 — JANORIN

@@ -1,8 +1,11 @@
 # Troubleshooting
 
-> **Status: closed beta — applications open at [getveritycore.com](https://getveritycore.com/), no public release yet.** There
+> **Status: closed beta in preparation — no public release yet, and beta
+> applications are not open yet. When they open, they will be announced
+> in this repository, currently VerityCore's only official public
+> channel.** There
 > is no public release yet; this page is ready for accepted beta
-> testers. Apply at [getveritycore.com](https://getveritycore.com/).
+> testers.
 
 ## The installer is blocked by SmartScreen
 Verify the SHA-256 checksum first (see [Install](INSTALL.md)). Beta
